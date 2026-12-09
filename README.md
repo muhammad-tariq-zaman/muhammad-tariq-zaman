@@ -1,6 +1,6 @@
 # Hi, I'm Muhammad Tariq Zaman 👋
 
-**IT Support Executive** based in Islamabad, Pakistan — I keep people's computers, networks, and accounts working so they can get on with their jobs.
+**IT Officer at CPSP (College of Physicians and Surgeons Pakistan)** based in Islamabad, Pakistan — I keep people's computers, networks, and accounts working so they can get on with their jobs.
 
 I have resolved **1,000+ support tickets within SLA** across my support roles, working mainly with Windows environments, Active Directory / Microsoft 365, and small-to-medium office networks. Before IT support I spent a year in **Quality Assurance**, which taught me documentation discipline and how to write a bug report a developer actually thanks you for.
 
@@ -23,7 +23,8 @@ I have resolved **1,000+ support tickets within SLA** across my support roles, w
 
 ## 💼 Experience snapshot
 
-- **IT Support Executive — OVEXTECH, Islamabad** (Apr 2026 – present)
+- **IT Officer — CPSP (College of Physicians and Surgeons Pakistan), Islamabad** (Nov 2026 – present)
+- **IT Support Executive — OVEXTECH, Islamabad** (Apr 2026 – Nov 2026)
   On-site IT support for a client office: workstation deployment, user support, network troubleshooting, asset inventory.
 - **IT Support Executive — NCRI, Pakistan branch** (Apr 2025 – Apr 2026)
   End-user support, ticketing and escalations, backups and imaging, cross-border coordination with a Tier-1 team abroad (Montreal).
